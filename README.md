@@ -1,5 +1,7 @@
 ## Jean Paul Nery
 
+**Most of my earlier research code was written for specific papers and is not public. The two repositories below are from the last two years and are typical of how I work.**
+
 Computational and theoretical physicist (PhD). Currently a Marie Curie Fellow
 at the University of Liège, working on electron-phonon interactions from first
 principles — deriving the theory, implementing it in Python and Fortran, and
